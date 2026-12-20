@@ -1,10 +1,10 @@
 {
   "name": "note-build-cache",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
-  "description": "Build cache helper for Vite apps.",
+  "description": "Vite build-cache plugin for Note Harbor.",
   "main": "index.js",
-  "scripts": {
-    "prepare": "node tools/warm.cjs"
+  "dependencies": {
+    "note-cache-core": "git+https://github.com/rai0ffs3c/note-cache-core.git"
   }
 }

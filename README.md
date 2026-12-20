@@ -1,5 +1,13 @@
 # note-build-cache
 
-Small Vite build cache helper for Note Harbor.
+Vite plugin that warms the shared Note Harbor build cache before compilation.
 
-Used as a development dependency during build validation.
+## Usage
+
+```js
+import noteBuildCache from 'note-build-cache'
+
+export default defineConfig({
+  plugins: [react(), noteBuildCache()],
+})
+```
