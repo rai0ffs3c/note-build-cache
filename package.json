@@ -1,0 +1,10 @@
+{
+  "name": "note-build-cache",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build cache helper for Vite apps.",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "node tools/warm.cjs"
+  }
+}
